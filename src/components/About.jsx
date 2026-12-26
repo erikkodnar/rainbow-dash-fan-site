@@ -8,7 +8,7 @@ const FACTS = [
 ]
 
 export function About() {
-  const [open] = useState(false)
+  const [open, setOpen] = useState(false)
 
   return (
     <section className="about">
