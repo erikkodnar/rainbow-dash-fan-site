@@ -1,0 +1,5 @@
+export { Hero } from './Hero'
+export { About } from './About'
+export { Gallery } from './Gallery'
+export { FunFacts } from './FunFacts'
+export { Footer } from './Footer'
